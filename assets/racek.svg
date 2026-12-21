@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 640" fill="#121212">
+<defs>
+ <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="matrix(1 -.13 -.44 1 0 0)"><path d="M0 0h28v28H0zM28 28h28v28H28z"/></pattern>
+ <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8"/></pattern>
+ <linearGradient id="sun" x2=".3" y2="1"><stop stop-color="#ff7614"/><stop offset="1" stop-color="#ff4c00"/></linearGradient>
+</defs>
+<circle cx="412" cy="319" r="254" fill="url(#sun)"/>
+<path fill="url(#dots)" opacity=".21" d="M74 330Q77 109 335 78L199 268zM410 567L732 298 605 515z"/>
+<path fill="white" d="M106 471l283-20-280 40zm50 47 341-39-329 54zm96 48 261-36-206 43zM130 199l236-22-236 33z"/>
+<path fill="#ff5900" d="M30 245l366-42-204 38zm10 168 244-43-59 24zm47 64 237-32-137 24zm203 109 395-75-232 55zm184-48 322-72-226 60zM465 121l346-55-270 56z"/>
+<path fill="url(#grid)" d="M553 386l284-53-64 110-314 56zM206 520l173-33-46 78-177 27z"/>
+<!-- Far wing -->
+<path d="M234 296Q350 154 464 136L745 95 507 185 351 301Z"/>
+<path fill="white" d="M306 242q68-78 167-89l112-20-148 45z"/>
+<!-- Tail and body -->
+<path d="M248 298L815 215 584 310l195-27-299 119-170 36-127-97z"/>
+<path fill="white" d="M399 308l330-70-195 78zm93 41 194-44-180 62z"/>
+<!-- Head and chest -->
+<path d="M111 309Q156 235 239 232Q303 227 378 264L561 318Q494 414 319 445L140 469 278 421Q197 421 144 361L95 346Z"/>
+<path fill="#fff" d="M128 310Q176 234 260 248Q307 254 378 287L494 337Q424 414 242 439L347 402Q211 421 155 350Z"/>
+<path fill="#cfd2d4" d="M159 350Q230 400 366 364L315 393Q206 412 159 350M204 282Q267 262 326 296L264 292Z"/>
+<!-- Beak -->
+<path d="M115 300L174 330Q145 366 77 363L16 373Q27 338 62 326Z"/>
+<path fill="#ff6500" d="M37 357Q46 342 71 334L115 314 151 331 82 346Z"/>
+<path fill="#ff6500" d="M73 356l72-18q-20 18-72 18"/>
+<path d="M94 331q13-12 22-4zM139 283Q168 301 233 292L209 302Q171 337 139 283Z"/>
+<circle cx="176" cy="305" r="8" fill="#ff6400"/><circle cx="174" cy="303" r="5"/>
+<!-- Swept wing -->
+<path d="M258 344Q342 306 394 230Q444 159 538 128L826 28Q785 97 600 164L812 111Q776 178 544 233L755 197Q716 254 485 296L664 274Q565 357 288 392L399 342Z"/>
+<path fill="#fff" d="M290 343Q356 316 408 238Q458 169 547 140L746 72 537 167 555 169 449 229 500 213 379 305 431 287 329 351Z"/>
+<path fill="#cfd2d4" d="M318 340L471 215 445 248 500 213 379 305 431 287 329 351Z"/>
+<path fill="#fff" d="M477 233l287-99Q675 181 477 233M439 294l250-75Q612 258 439 294M401 343l185-47Q539 322 401 343"/>
+<path d="M593 140L840 76 669 128zm47 68 200-47-176 46zM373 449l330-62-211 50zM42 444l144-28-76 21z"/>
+</svg>
